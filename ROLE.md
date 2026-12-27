@@ -40,4 +40,4 @@ collector, the owner's collection, and the list of things and their ids.
   guesses; whether that holds for the list of ids too is not decided.
 - How knowledge is best shown, and whether collecting and displaying are one interface.
 
-Follows the shared design up to change 3.
+Follows the shared design up to change 4.

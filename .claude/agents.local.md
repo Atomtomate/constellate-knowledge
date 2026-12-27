@@ -44,8 +44,8 @@ design's coordinator. A change to the agents goes to the agents' coordinator.
 Names only: ids, links and anything private stay out of this public repository.
 
 - Coordinator: "Constellate knowledge base: coordinator", a cloud session. The shared design's:
-  "Project overview: coordinator". The framework's: "Constellate framework: coordinator". The server and the PC:
-  "Operations: server and PC". Changes to the agents: "Coordinator Agents" (2026-12-27)
+  "Project overview: coordinator". The framework's: "Constellate framework: coordinator". The
+  server and the PC: "Operations: server and PC". Changes to the agents: "Coordinator Agents" (2026-12-27)
 - Desk: none yet; the coordinator asks the owner in its own chat until they choose (2026-12-27)
 - Documentation session: none (2026-12-27)
 - Standing reviewer: none (2026-12-27)

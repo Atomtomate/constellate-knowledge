@@ -62,10 +62,12 @@ One line each, dated. A decision that needs its reasons argued gets a file under
   follows it.
 - What
   [ADR-0007's table](https://github.com/Atomtomate/constellate/blob/main/docs/adr/0007-separate-apps-over-a-broker.md#decision)
-  keeps of ADR-0006 binds too (2026-12-27). Above all: no other part reads this project's database, and it
-  reads no other part's; and one language per deployable.
-- Whether the knowledge base answers over HTTP is its own choice. Where it does, it keeps to what bound it before
-  the shared design: a committed OpenAPI file that the build checks, and Constellate's
+  keeps of ADR-0006 binds too (2026-12-27). Above all: no other part reads this project's
+  database, and it reads no other part's; and one language per deployable.
+- The app framework, once this project first uses it, is a submodule pinned to a commit (change 4 of
+  the shared design, 2026-12-27).
+- Whether the knowledge base answers over HTTP is its own choice. Where it does, it
+  keeps to a committed OpenAPI file that the build checks, and to Constellate's
   [conventions](https://github.com/Atomtomate/constellate/blob/main/docs/03-architecture.md#conventions)
   for errors, request ids, paging and times (the session, 2026-12-27).
 
