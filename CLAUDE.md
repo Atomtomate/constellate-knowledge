@@ -53,6 +53,7 @@ One line each, dated. A decision that needs its reasons argued gets a file under
 - The collection is stored apart from the listening log. Each kind of entry has its own fields,
   which the owner adds to and takes from; there is no core common to all kinds (the owner,
   2026-12-23).
+- Artists and channels are the first kinds of the collection (the owner, 2026-12-23).
 - [`ROLE.md`](ROLE.md) says what this project holds and what it leaves to the others (the owner's
   rule for every project, 2026-12-26).
 - What binds every project of Constellate binds this one: the
