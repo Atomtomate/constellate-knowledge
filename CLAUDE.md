@@ -51,11 +51,12 @@ One line each, dated. A decision that needs its reasons argued gets a file under
 - In the collection a program never guesses that two things are the same; the owner joins entries
   (the owner, 2026-12-23).
 - The collection is stored apart from the listening log. Each kind of entry has its own fields,
-  which the owner adds to and takes from; there is no core common to all kinds (the owner,
-  2026-12-23).
+  which the owner adds to and takes from (the owner, 2026-12-23). A core common to all kinds is not
+  seen yet, and stays open.
 - Artists and channels are the first kinds of the collection (the owner, 2026-12-23).
 - An existing, self-hosted bookmark tool is tried as the way in before one is built (the owner,
-  2026-12-27). The collection is built here either way.
+  2026-12-27). It is a trial: keeping the tool for good would touch the decision that all this is one
+  application, and goes to the owner and through the shared design's changes first.
 - [`ROLE.md`](ROLE.md) says what this project holds and what it leaves to the others (the owner's
   rule for every project, 2026-12-26).
 - What binds every project of Constellate binds this one: the
