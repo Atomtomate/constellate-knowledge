@@ -2,7 +2,7 @@
 
 The knowledge base of [Constellate](https://github.com/Atomtomate/constellate), its owner's personal
 system: the collector, the owner's collection, and the list of things and their ids. It is one
-application, in a repository of its own. Nothing is built yet; the first piece is being planned.
+application, in a repository of its own. Nothing is built yet.
 
 ## Nothing private in here
 
@@ -54,6 +54,8 @@ One line each, dated. A decision that needs its reasons argued gets a file under
   which the owner adds to and takes from; there is no core common to all kinds (the owner,
   2026-12-23).
 - Artists and channels are the first kinds of the collection (the owner, 2026-12-23).
+- An existing, self-hosted bookmark tool is tried as the way in before one is built (the owner,
+  2026-12-27). The collection is built here either way.
 - [`ROLE.md`](ROLE.md) says what this project holds and what it leaves to the others (the owner's
   rule for every project, 2026-12-26).
 - What binds every project of Constellate binds this one: the

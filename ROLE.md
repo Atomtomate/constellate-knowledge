@@ -34,7 +34,7 @@ collector, the owner's collection, and the list of things and their ids.
 
 **Open**
 
-- Whether an existing tool is the way in, and which kinds follow artists and channels.
+- Whether the way in stays an existing tool, which is on trial since 2026-12-27, and which kinds follow artists and channels.
 - Whether the knowledge base or the owner's notes tool owns the notes.
 - What happens when a new thing may be one the list already has. For the collection a program never
   guesses; whether that holds for the list of ids too is not decided.
